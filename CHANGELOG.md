@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Send a standard connection name (jetpack_starter_plugin_dashboard) from the connect screen, so WordPress.com shows its unified connection screen.
 - Update package dependencies.
 
 ## 0.12.0 - 2026-12-10
